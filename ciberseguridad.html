@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciberseguridad</title>
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+<body>
+<div class="relative">
+  <div class="fixed w-full z-50">
+      <!-- BARRA DE NAVEGACION PARTE 1 -->
+      <div class="py-1 p-10 bg-netpro-green-oscuro text-sm text-gray-300 ">
+        <div class="flex container justify-between mx-auto ">
+          <div class="flex items-center">
+            <div>
+              Centro Educativo especializado en tecnología 
+            </div>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-4">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+            </svg>
+          </div>
+          <div class="flex items-center gap-x-4 ">
+            <a href="https://www.facebook.com/netpro.sarl" class="hover:text-gray-50" target="_blank">Facebook</a>
+            <a href="https://www.instagram.com/netpro.lb?igsh=c2ZjMHY0ODRuZHdy" class="hover:text-gray-50" target="_blank">Instagram</a>
+            <a href="https://www.tiktok.com/@net_pro_lb?is_from_webapp=1&sender_device=pc" class="hover:text-gray-50" target="_blank">TikTok</a>
+          </div>
+        </div>    
+      </div>
+
+      <!-- BARRA DE NAVEGACION PARTE 2 -->
+      <div class="px-1 relative bg-white shadow-md">
+        <div class="container mx-auto py-5 flex justify-between items-center">
+          <div class="flex items-center gap-x-6">
+            <img src="https://i.postimg.cc/N0Jhtmdb/logonetpro.jpg" alt="Netpro" class="w-64 h-auto">
+            
+              <!-- MENU NOSOTROS -->
+            <a href="index.html" class="text-gray-700  hover:text-sky-600">Inicio</a>
+
+            <div class="relative group">
+              <button class="flex items-center gap-1 text-gray-700 hover:text-sky-600 transition">
+                <span>Nosotros</span>
+                <svg class="w-4 h-4 text-gray-500  group-hover:rotate-180 transition-transform duration-200"
+                  fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+
+              <!-- ZONA ACTIVA INVISIBLE que evita la zona muerta -->
+              <div class="left-0 top-full w-full h-4 group-hover:block hidden absolute"></div>
+
+              <!-- SUBMENÚ -->
+              <div
+                class="left-0 top-full translate-y-4
+                      w-52 bg-white/95 backdrop-blur border border-gray-200 rounded-xl shadow-xl
+                      opacity-0 invisible group-hover:opacity-100 group-hover:visible
+                      pointer-events-none group-hover:pointer-events-auto
+                      transition-all duration-200 z-50 absolute">
+
+                <a href="historia.html" class="block px-4 py-2 mx-1 mt-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md">
+                  Historia
+                </a>
+
+                <a href="mentoria.html" class="block px-4 py-2 mx-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                  Mentoría institucional
+                </a>
+              </div>
+            </div>   
+            
+
+            <!-- MENU PROGRAMAS DE CISCO -->
+           <div class="relative group">
+             <button class="flex items-center gap-1 text-gray-700 hover:text-sky-600 transition">
+               <span>Áreas tematicas</span>
+               <svg class="w-4 h-4 text-gray-500 transition-transform duration-200 group-hover:rotate-180"
+                 fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+
+            <!-- ZONA ACTIVA INVISIBLE -->
+            <div class="absolute left-0 top-full w-full h-4 group-hover:block hidden"></div>
+
+            <!-- SUBMENÚ -->
+            <div
+              class="absolute left-0 top-full translate-y-4
+                    w-52 bg-white/95 backdrop-blur border border-gray-200 rounded-xl shadow-xl
+                    opacity-0 invisible group-hover:opacity-100 group-hover:visible
+                    pointer-events-none group-hover:pointer-events-auto
+                    transition-all duration-200 z-50">
+
+              <a href="ciberseguridad.html" class="block px-4 py-2 mx-1 mt-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                Ciberseguridad
+              </a>
+
+              <a href="redes.html" class="block px-4 py-2 mx-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                Redes
+              </a>
+
+              <a href="inteligencia.html" class="block px-4 py-2 mx-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                Inteligencia artificial y ciencia de datos
+              </a>
+
+              <a href="programacion.html" class="block px-4 py-2 mx-1 mb-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                Programación
+              </a>
+
+              <a href="tecnologia.html" class="block px-4 py-2 mx-1 mb-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                Tecnología de la informacion
+              </a>
+
+              <a href="instruccion.html" class="block px-4 py-2 mx-1 mb-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                Instruccion digital
+              </a>
+
+              <a href="sostenibilidad.html" class="block px-4 py-2 mx-1 mb-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md  ">
+                sostenibilidad
+              </a>
+
+              <a href="cisco.html" class="block px-4 py-2 text-sm mx-1 mb-1 text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                Cisco Packet tracer
+              </a>
+
+            </div>
+           </div>  
+
+            <!--ADMISION -->
+            <a href="admision.html" class="text-gray-700  hover:text-sky-600">Admisión</a>
+
+            <!--Certificaciones-->
+            <a href="certificaciones.html" class="mr-2 text-gray-700  hover:text-sky-600">Certificaciones</a>     
+          </div>
+
+          <div class="flex gap-x-6">
+              <a href="https://site2.q10.com/User/Login" class=" flex items-center px-5 py-3 border-2 rounded-lg  bg-netpro-azul-claro text-white font-bold hover:bg-white hover:text-netpro-azul-claro  border-netpro-azul-claro " target="_blank">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 9V5.25A2.25 2.25 0 0 1 10.5 3h6a2.25 2.25 0 0 1 2.25 2.25v13.5A2.25 2.25 0 0 1 16.5 21h-6a2.25 2.25 0 0 1-2.25-2.25V15M12 9l3 3m0 0-3 3m3-3H2.25" />
+                    </svg>
+                  Plataforma digital</a> 
+          </div>
+        </div>
+      </div>
+  </div>
+  
+ <!--cuerpo -->
+  <div class="flex relative w-full h-132 ">
+    <div class="flex flex-col justify-center  w-1/2 py-3 px-45 bg-netpro-green-oscuro ">
+      <h1 class=" text-4xl text-white font-bold py-10">Ciberseguridad</h1>
+      <p class="text-white ">En el mundo digital, la ciberseguridad es esencial. Aprenda las habilidades para este campo clave.</p>
+    </div>
+
+    <div class="w-1/2 bg-white">  <img class="w-full object-cover h-132" src="https://i.postimg.cc/gk5XKTwK/image.png" class="image-leng" alt=""></div>
+  </div>
+  
+  <!--tarjetas 3-->
+    <div class="bg-gray-100 flex items-start justify-start gap-x-10 py-3 px-45">
+
+      <div class=" flex gap-x-3 pr-10 border-r-2 border-black">
+        <div>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" />
+          </svg>
+        </div>
+        <div>
+          <a href="#aprendizaje" class="text-black font-semibold">Empieza aprender</a>
+        </div>        
+      </div>
+
+      <div class="flex gap-x-3 pr-10 border-r-2 border-black">
+        <div>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 0 0 2.625.372 9.337 9.337 0 0 0 4.121-.952 4.125 4.125 0 0 0-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 0 1 8.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0 1 11.964-3.07M12 6.375a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0Zm8.25 2.25a2.625 2.625 0 1 1-5.25 0 2.625 2.625 0 0 1 5.25 0Z" />
+          </svg>
+        </div>
+        <div>
+
+          <a href="#viaje" class="text-black font-semibold">Viaje de aprendizaje</a>
+        </div>  
+      </div>
+
+      <div class="flex gap-x-3 pr-10">
+        <div>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+             <path stroke-linecap="round" stroke-linejoin="round" d="M15.666 3.888A2.25 2.25 0 0 0 13.5 2.25h-3c-1.03 0-1.9.693-2.166 1.638m7.332 0c.055.194.084.4.084.612v0a.75.75 0 0 1-.75.75H9a.75.75 0 0 1-.75-.75v0c0-.212.03-.418.084-.612m7.332 0c.646.049 1.288.11 1.927.184 1.1.128 1.907 1.077 1.907 2.185V19.5a2.25 2.25 0 0 1-2.25 2.25H6.75A2.25 2.25 0 0 1 4.5 19.5V6.257c0-1.108.806-2.057 1.907-2.185a48.208 48.208 0 0 1 1.927-.184" />
+          </svg>
+        </div>
+        <div>
+          <a href="" class="text-black font-semibold">Empleos de ciberseguridad</a>
+        </div>        
+      </div>
+    </div>
+
+    <!--Apartado de 4 tarjetas-->
+    <div id="aprendizaje" class="py-20 p-45">
+      <div class="container mx-auto text-start">      
+            <div><h1 class="text-3xl tracking-normal mb-4 text-netpro-green-oscuro uppercase">Comience a aprender</h1></div>
+      </div>
+      <div class="container mx-auto flex gap-x-6 ">
+        <!--Introduccion de ciberseguridad-->
+        <div class="w-1/4 bg-gray-200 rounded-lg shadow hover:bg-blue-100 ">
+          <!--a la imagen un h-28 establecer tamaño ,object es para que imagen cubra y w-full para que rellene-->        
+            <div><img class="rounded-t-lg  h-48 object-cover w-full" src="https://i.postimg.cc/CxCQmj5y/image.png" alt=""></div>
+            <div class="mx-6 my-6">
+              <!--se agrega h-10 para establecer alturas, establecemos altura al div subtitulo-->
+              <!--pt-2 para espacio arriba y se vea mas centro todo los subtitulos -->
+              <div class="uppercase text-netpro2-celeste-futsia tracking-wider text-center font-semibold h-10 pt-2">Introducción a Ciberseguridad</div>
+              <!--establecemos una altura al div de descripcion-->
+              <div class="mt-5 h-38">Si está conectado, necesita protección. Obtenga las habilidades para proteger su propia vida digital y defender a una organización de las amenazas.</div>
+            </div>                   
+        </div>
+        <!--Redes-->
+        <div class="w-1/4 bg-gray-200 rounded-lg shadow hover:bg-blue-100 ">        
+            <div><img class="rounded-t-lg  h-48 object-cover w-full" src="https://i.postimg.cc/pdFywLNX/image.png" alt=""></div>
+            <div class="mx-6 my-6">
+              <div class="uppercase text-netpro2-celeste-futsia tracking-wider text-center font-semibold h-10 pt-2">Redes</div>
+              <div class="mt-5 h-38">Las redes informáticas son la infraestructura que impulsa Internet. Aprender cómo funcionan es valioso para cualquier carrera en tecnología.</div> 
+            </div>                   
+        </div> 
+
+        <!--Inteligencia-->
+        <div class="w-1/4 bg-gray-200 rounded-lg shadow hover:bg-blue-100">        
+            <div><img class="rounded-t-lg  h-48 object-cover w-full" src="https://i.postimg.cc/NG4LqnnX/image.png" alt=""></div>
+            <div class="mx-6 my-6 ">
+              <div class="uppercase text-netpro2-celeste-futsia tracking-wider text-center font-semibold h-10 pt-2">Inteligencia artificial y ciencia de datos</div>
+              <div class="mt-5 h-38">Los datos están en todas partes. Explore cómo los datos están transformando el mundo y creando nuevos y emocionantes trabajos.</div>
+            </div>                   
+        </div> 
+
+        <!--Programacion-->
+        <div class="w-1/4 bg-gray-200 rounded-lg shadow hover:bg-blue-100 ">        
+            <div><img class="rounded-t-lg  h-48 object-cover w-full" src="https://i.postimg.cc/3RZrhytY/image.png" alt=""></div>
+            <div class="mx-6 my-6">
+              <div class="uppercase text-netpro2-celeste-futsia tracking-wider text-center font-semibold h-10 pt-2">Programación</div>
+              <div class="mt-5 h-38">Aprender a codificar pone el mundo a su alcance. Cree sus propios proyectos, adquiera valiosas habilidades de codificación y desarrolle el pensamiento algorítmico, una excelente habilidad que se puede transmitir.</div>
+            </div>                   
+        </div>      
+      </div>
+    </div>
+
+    <!--significado-->
+    <div id="viaje" class="flex items-center justify-between py-20 px-45  bg-gray-50 ">
+    <div class="flex items-center container mx-auto gap-x-5">
+      <div class="w-1/2 ">
+        <div class="mb-6 pl-3 border-l-8 border-netpro-green-oscuro">
+          <h1 class="text-3xl font-semibold ">
+            ¿Qué es la ciberseguridad?
+          </h1>
+        </div>
+        <p class="  text-gray-500 ">
+         La ciberseguridad permite proteger equipos, redes, programas y datos contra ataques digitales, daños o acceso no autorizado. Utiliza diversas técnicas y herramientas que garantizar la integridad, confidencialidad y disponibilidad de los sistemas y datos de TI. Con más dispositivos que personas en el mundo, el panorama de la defensa es amplio. Hay gran demanda de profesionales especializados en ciberseguridad que puedan proteger las organizaciones.
+        </p>
+      </div>
+
+      <div class="w-1/2 ">
+          <img width="1000" height="1000" src="https://www.netacad.com/sfa-assets/images/png/skillstoJobImage.png" class="image-leng" alt="">
+      </div>
+    </div>
+  </div>
+
+  <!--a donde puede llevar-->
+  <div class="flex flex-col py-20 px-45">
+    <div class="pb-10 ">
+          <h1 class="text-3xl font-semibold ">
+            ¿Qué es la ciberseguridad?
+          </h1>
+    </div>
+    <img width="700" height="700" src="https://i.postimg.cc/j2VhWSHd/image.png" class="image-leng w-full" alt="">
+  </div>
+
+  <!--importancia-->
+  <div class="bg-netpro-green-oscuro py-20 px-45">
+        <div class="flex items-center justify-center text-4xl text-white pb-20">¿Por qué es importante obtener una certificación?</div>
+        <div class="flex">
+        <div class="w-1/3 flex flex-col items-center justify-center border-r-2 border-white text-white">
+            <div class="text-6xl pb-10 text-net font-bold">45%</div>
+            <p>El 54 % de las organizaciones ha experimentado un incidente de ciberseguridad en el último año.</p>
+        </div>
+        
+        <div class="w-1/3 flex flex-col items-center justify-center border-r-2 border-white  text-white">
+            <div class="text-6xl pb-10 font-bold" >4 millones</div>
+            <p class="mx-10">Hay una escasez de casi 4 millones de profesionales especializados en ciberseguridad en todo el mundo</p>
+        </div>
+
+        <div class="w-1/3  flex flex-col items-center justify-center text-white">
+            <div class="text-6xl pb-10 font-bold" >3%</div>
+            <p class="mx-10">Apenas el 3 % de las organizaciones cuenta con una preparación avanzada en ciberseguridad en 2024.</p>
+        </div>
+        </div>
+  </div>
+
+  <!--espacio para frase-->
+  <div class="bg-gray-50 py-20 p-45">
+    <div class="flex items-start text-2xl font-semibold  px-3 border-l-4 border-netpro-green-oscuro ">6 razones poderosas para certificarte en ciberseguridad</div>
+    <div class="flex  gap-x-10 mt-10">
+      <div class="w-1/3 border-b-2 border-gray-500 flex flex-col items-star ">
+        <div class="flex pb-5 font-semibold gap-x-5"> 
+          <svg class="w-6 h-6 text-gray-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+            <path fill-rule="evenodd" d="M6.32 2.577a49.255 49.255 0 0 1 11.36 0c1.497.174 2.57 1.46 2.57 2.93V21a.75.75 0 0 1-1.085.67L12 18.089l-7.165 3.583A.75.75 0 0 1 3.75 21V5.507c0-1.47 1.073-2.756 2.57-2.93Z" clip-rule="evenodd" />
+          </svg>
+        Alta demanda laboral</div>
+        <p class="pb-10 text-gray-500">El 54 % de las organizaciones ha experimentado un incidente de ciberseguridad en el último año3.</p>
+      </div>
+
+      <div class="w-1/3 border-b-2 border-gray-500 flex flex-col items-star ">
+        <div class="flex pb-5 font-semibold gap-x-5"> 
+          <svg class="w-6 h-6 text-gray-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+            <path fill-rule="evenodd" d="M6.32 2.577a49.255 49.255 0 0 1 11.36 0c1.497.174 2.57 1.46 2.57 2.93V21a.75.75 0 0 1-1.085.67L12 18.089l-7.165 3.583A.75.75 0 0 1 3.75 21V5.507c0-1.47 1.073-2.756 2.57-2.93Z" clip-rule="evenodd" />
+          </svg>
+        Validación oficial de conocimientos y habilidades</div>
+        <p class="pb-10 text-gray-500">Una certificación es una prueba externa de que dominas conceptos y técnicas de seguridad. No es solo “saber”, sino demostrarlo con un estándar reconocido.</p>
+      </div>
+
+      <div class="w-1/3 border-b-2 border-gray-500 flex flex-col items-star ">
+        <div class="flex pb-5 font-semibold gap-x-5"> 
+          <svg class="w-6 h-6 text-gray-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+            <path fill-rule="evenodd" d="M6.32 2.577a49.255 49.255 0 0 1 11.36 0c1.497.174 2.57 1.46 2.57 2.93V21a.75.75 0 0 1-1.085.67L12 18.089l-7.165 3.583A.75.75 0 0 1 3.75 21V5.507c0-1.47 1.073-2.756 2.57-2.93Z" clip-rule="evenodd" />
+          </svg>
+        Mayor empleabilidad y competitividad laboral</div>
+        <p class="pb-10 text-gray-500">- Las empresas buscan profesionales certificados porque necesitan garantías de que saben proteger sistemas y datos. En un mercado saturado, una certificación te diferencia.</p>
+      </div>
+    </div>
+
+    <div class="flex gap-x-10 mt-10">
+      <div class="w-1/3 border-b-2 border-gray-500 flex flex-col items-star ">
+        <div class="flex pb-5 font-semibold gap-x-5"> 
+          <svg class="w-6 h-6 text-gray-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+            <path fill-rule="evenodd" d="M6.32 2.577a49.255 49.255 0 0 1 11.36 0c1.497.174 2.57 1.46 2.57 2.93V21a.75.75 0 0 1-1.085.67L12 18.089l-7.165 3.583A.75.75 0 0 1 3.75 21V5.507c0-1.47 1.073-2.756 2.57-2.93Z" clip-rule="evenodd" />
+          </svg>
+        Acceso a mejores salarios y oportunidades</div>
+        <p class="pb-10 text-gray-500">Los perfiles certificados suelen recibir mejores ofertas económicas y más posibilidades de ascenso, porque aportan confianza y credibilidad a la organización</p>
+      </div>
+
+      <div class="w-1/3 border-b-2 border-gray-500 flex flex-col items-star ">
+        <div class="flex pb-5 font-semibold gap-x-5"> 
+          <svg class="w-6 h-6 text-gray-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+            <path fill-rule="evenodd" d="M6.32 2.577a49.255 49.255 0 0 1 11.36 0c1.497.174 2.57 1.46 2.57 2.93V21a.75.75 0 0 1-1.085.67L12 18.089l-7.165 3.583A.75.75 0 0 1 3.75 21V5.507c0-1.47 1.073-2.756 2.57-2.93Z" clip-rule="evenodd" />
+          </svg>
+        Reconocimiento internacional </div>
+        <p class="pb-10 text-gray-500">- Certificaciones como CISSP, CEH o CompTIA Security+ son reconocidas globalmente. Esto te permite trabajar en distintos países o en empresas multinacionales.</p>
+      </div>
+
+      <div class="w-1/3 border-b-2 border-gray-500 flex flex-col items-star ">
+        <div class="flex pb-5 font-semibold gap-x-5"> 
+          <svg class="w-6 h-6 text-gray-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+            <path fill-rule="evenodd" d="M6.32 2.577a49.255 49.255 0 0 1 11.36 0c1.497.174 2.57 1.46 2.57 2.93V21a.75.75 0 0 1-1.085.67L12 18.089l-7.165 3.583A.75.75 0 0 1 3.75 21V5.507c0-1.47 1.073-2.756 2.57-2.93Z" clip-rule="evenodd" />
+          </svg>
+        Actualización constante frente a nuevas amenazas</div>
+        <p class="pb-10 text-gray-500">El proceso de certificación obliga a estudiar tendencias, ataques recientes y defensas modernas. Así te mantienes vigente en un campo que cambia cada día.</p>
+      </div>
+      
+    </div>
+  </div>
+
+
+  <!--Pie de pagina-->
+  <footer class="flex items-center  bg-netpro-green-oscuro">
+    <div class="py-2 px-45  w-full ">
+      <div class=" mx-4 py-8 text-white flex border-b border-white gap-5 w-full">
+        <!--Uno-->
+        <div class="w-1/4 items-center">
+          <div class="flex w-1/2 items-center gap-1">
+            <div><img width="400" height="400" src="https://i.postimg.cc/fbJSPMvq/image-removebg-preview-(6).png" alt=""></div>
+          </div>
+            <p class="text-xs pt-5">Instituto de educacion Superior Netpro. Formando profesionales desde hace mas de 50 años</p>
+        </div>
+        <!--DOS-->
+        <div class="flex flex-col w-1/4 text-left">
+          <h3 class="font-semibold pb-2">Programas de Estudio</h3>
+          <a class="text-xs p-1 hover:text-gray-300">Introduccion a ciberseguridad</a>
+          <a class="text-xs p-1 hover:text-gray-300">Redes</a>
+          <a class="text-xs p-1 hover:text-gray-300">Inteligencia artificial</a>
+          <a class="text-xs p-1 hover:text-gray-300">Programacion</a>
+          <a class="text-xs p-1 hover:text-gray-300">Tecnologia d ela informacion</a>
+          <a class="text-xs p-1 hover:text-gray-300">Instruccion digital</a>
+          <a class="text-xs p-1 hover:text-gray-300">Sostenibilidad</a>
+          <a class="text-xs p-1 hover:text-gray-300">Cisco packet tracer</a>
+        </div>
+        <!--Tres-->
+        <div class="flex flex-col w-1/4 text-left">
+          <h3 class="font-semibold pb-2">Recursos</h3>
+          <a href="https://site2.q10.com/User/Login" target="_blank" class="pl-1 pb-1 pt-1 text-xs hover:text-gray-300">Plataforma Virtual</a>
+          <a class="p-1 text-xs hover:text-gray-300">Noticias y Eventos</a>
+        </div>
+        <!--Cuatro-->
+        <div class="flex flex-col w-1/4 text-left">
+          <h3 class="font-semibold pb-2">Enlaces Rápidos</h3>
+          <a  class="pl-1 pb-1 pt-1 text-xs hover:text-gray-300">Contactos</a>
+          <a class="p-1 text-xs hover:text-gray-300">Mision y visión</a>
+        </div>
+      </div>
+
+      <!--Final-->
+      <div class="flex justify-between  pl-4 pr-0 pt-4 pb-6 ">
+        <p class="text-white text-xs">&copy; 2025 NETPRO -Programa de Estudios Arquitectura de Plataformas y Servicios de TI</p>
+        <div class="flex gap-2">
+          <a href="https://www.tiktok.com/@net_pro_lb?is_from_webapp=1&sender_device=pc" class="px-1 py-1 rounded-lg bg-gray-200 hover:bg-gray-300  hover:text-gray-50" target="_blank"><img width="15" eight="15" src="https://i.postimg.cc/Fs5nSD89/tiktok.jpg" alt="tiktok-new"/></a>
+          <a href="https://www.facebook.com/netpro.sarl" class="px-1 py-1 rounded-lg bg-gray-200 hover:bg-gray-300  hover:text-gray-50" target="_blank"><img width="15" height="15" src="https://img.icons8.com/fluency/48/facebook-new.png" alt="facebook-new"/></a>
+          <a href="https://www.instagram.com/netpro.lb?igsh=c2ZjMHY0ODRuZHdy" class="px-1 py-1 rounded-lg bg-gray-200 hover:bg-gray-300  hover:text-gray-50" target="_blank"><img width="15" height="15" src="https://i.postimg.cc/bJ4V3TvH/instagram.jpg" alt="instagram-logo"/></a>
+      </div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<div lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historia</title>
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+<body>
+<div class="relative">
+    <div class="fixed w-full z-50">
+      <!-- BARRA DE NAVEGACION PARTE 1 -->
+      <div class="py-1 p-10 bg-netpro-green-oscuro text-sm text-gray-300 ">
+        <div class="flex container justify-between mx-auto ">
+          <div class="flex items-center">
+            <div>
+              Centro Educativo especializado en tecnología 
+            </div>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-4">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+            </svg>
+          </div>
+          <div class="flex items-center gap-x-4 ">
+            <a href="https://www.facebook.com/netpro.sarl" class="hover:text-gray-50" target="_blank">Facebook</a>
+            <a href="https://www.instagram.com/netpro.lb?igsh=c2ZjMHY0ODRuZHdy" class="hover:text-gray-50" target="_blank">Instagram</a>
+            <a href="https://www.tiktok.com/@net_pro_lb?is_from_webapp=1&sender_device=pc" class="hover:text-gray-50" target="_blank">TikTok</a>
+          </div>
+        </div>    
+      </div>
+
+      <!-- BARRA DE NAVEGACION PARTE 2 -->
+      <div class="px-1 relative bg-white shadow-md">
+        <div class="container mx-auto py-5 flex justify-between items-center">
+          <div class="flex items-center gap-x-6">
+            <img src="https://i.postimg.cc/N0Jhtmdb/logonetpro.jpg" alt="Netpro" class="w-64 h-auto">
+            
+              <!-- MENU NOSOTROS -->
+            <a href="index.html" class="text-gray-700  hover:text-sky-600">Inicio</a>
+
+            <div class="relative group">
+              <button class="flex items-center gap-1 text-gray-700 hover:text-sky-600 transition">
+                <span>Nosotros</span>
+                <svg class="w-4 h-4 text-gray-500  group-hover:rotate-180 transition-transform duration-200"
+                  fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+
+              <!-- ZONA ACTIVA INVISIBLE que evita la zona muerta -->
+              <div class="left-0 top-full w-full h-4 group-hover:block hidden absolute"></div>
+
+              <!-- SUBMENÚ -->
+              <div
+                class="left-0 top-full translate-y-4
+                      w-52 bg-white/95 backdrop-blur border border-gray-200 rounded-xl shadow-xl
+                      opacity-0 invisible group-hover:opacity-100 group-hover:visible
+                      pointer-events-none group-hover:pointer-events-auto
+                      transition-all duration-200 z-50 absolute">
+
+                <a href="historia.html" class="block px-4 py-2 mx-1 mt-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md">
+                  Historia
+                </a>
+
+                <a href="mentoria.html" class="block px-4 py-2 mx-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                  Mentoría institucional
+                </a>
+              </div>
+            </div>   
+            
+
+            <!-- MENU PROGRAMAS DE CISCO -->
+           <div class="relative group">
+             <button class="flex items-center gap-1 text-gray-700 hover:text-sky-600 transition">
+               <span>Áreas tematicas</span>
+               <svg class="w-4 h-4 text-gray-500 transition-transform duration-200 group-hover:rotate-180"
+                 fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+
+            <!-- ZONA ACTIVA INVISIBLE -->
+            <div class="absolute left-0 top-full w-full h-4 group-hover:block hidden"></div>
+
+            <!-- SUBMENÚ -->
+            <div
+              class="absolute left-0 top-full translate-y-4
+                    w-52 bg-white/95 backdrop-blur border border-gray-200 rounded-xl shadow-xl
+                    opacity-0 invisible group-hover:opacity-100 group-hover:visible
+                    pointer-events-none group-hover:pointer-events-auto
+                    transition-all duration-200 z-50">
+
+              <a href="ciberseguridad.html" class="block px-4 py-2 mx-1 mt-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                Ciberseguridad
+              </a>
+
+              <a href="redes.html" class="block px-4 py-2 mx-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                Redes
+              </a>
+
+              <a href="inteligencia.html" class="block px-4 py-2 mx-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                Inteligencia artificial y ciencia de datos
+              </a>
+
+              <a href="programacion.html" class="block px-4 py-2 mx-1 mb-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                Programación
+              </a>
+
+              <a href="tecnologia.html" class="block px-4 py-2 mx-1 mb-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                Tecnología de la informacion
+              </a>
+
+              <a href="instruccion.html" class="block px-4 py-2 mx-1 mb-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                Instruccion digital
+              </a>
+
+              <a href="sostenibilidad.html" class="block px-4 py-2 mx-1 mb-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md  ">
+                sostenibilidad
+              </a>
+
+              <a href="cisco.html" class="block px-4 py-2 text-sm mx-1 mb-1 text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                Cisco Packet tracer
+              </a>
+
+            </div>
+           </div>  
+
+            <!--ADMISION -->
+            <a href="admision.html" class="text-gray-700  hover:text-sky-600">Admisión</a>
+
+            <!--Certificaciones-->
+            <a href="certificaciones.html" class="mr-2 text-gray-700  hover:text-sky-600">Certificaciones</a>     
+          </div>
+
+          <div class="flex gap-x-6">
+              <a href="https://site2.q10.com/User/Login" class=" flex items-center px-5 py-3 border-2 rounded-lg  bg-netpro-azul-claro text-white font-bold hover:bg-white hover:text-netpro-azul-claro  border-netpro-azul-claro " target="_blank">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 9V5.25A2.25 2.25 0 0 1 10.5 3h6a2.25 2.25 0 0 1 2.25 2.25v13.5A2.25 2.25 0 0 1 16.5 21h-6a2.25 2.25 0 0 1-2.25-2.25V15M12 9l3 3m0 0-3 3m3-3H2.25" />
+                    </svg>
+                  Plataforma digital</a> 
+          </div>
+        </div>
+      </div>
+  </div>
+
+  
+ <!-- CUERPO DEL SITIO WEB PARTE 1-->
+  <div class="flex">
+          <img class="w-full"  width="1700" height="1000" src="https://i.postimg.cc/Dz1Frk75/imageneedi.jpg" class="image-leng" alt="">
+  </div>
+
+  <!-- CUERPO DEL SITIO PARTE 2 -->
+  <div class="flex flex-col relative h-60 w-full">
+    <div class="h-1/2"> <img class="w-full" width="1700" height="1700" src="https://i.postimg.cc/7Znrh19G/imageneedi5.jpg" class="image-leng" alt=""></div>
+    <div class="h-1/2  bg-white object-cover"></div>
+ 
+    <div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 
+                    bg-netpro-green-oscuro rounded-lg shadow-xl flex px-8 py-6 w-3/4 items-center justify-center ">
+          <h1 class="py-5 text-2xl text-white font-bold">NUESTRA HISTORIA</h1>
+        </div>
+    </div>
+  </div>
+
+   <div class="flex items-center justify-between p-35 mb-10 bg-white gap-x-10">
+      <div class="w-1/2">
+       <p class="pl-15">Hace más de cincuenta años nació nuestro instituto con la visión de formar profesionales capaces de transformar el futuro. Lo que comenzó como una pequeña escuela técnica se convirtió en un referente nacional en innovación digital. A lo largo de las décadas, hemos acompañado la evolución de la tecnología, adaptándonos a cada cambio y liderando en áreas como redes, programación y desarrollo de soluciones digitales. Hoy, con medio siglo de experiencia, seguimos siendo pioneros en preparar a nuevas generaciones para enfrentar los retos del mundo conectado, impulsando proyectos que integran creatividad, lógica y herramientas de vanguardia.</p>
+      </div>
+      <div class="w-1/2 flex items-center justify-center">
+        <img width="600" height="600" src="https://i.postimg.cc/8PXsz6kS/image.png" class="image-leng" alt="">
+      </div>
+   </div>
+ </body>
+
+  <!--Pie de pagina-->
+  <footer class="flex items-center  bg-netpro-green-oscuro">
+    <div class="py-2 px-45  w-full ">
+      <div class=" mx-4 py-8 text-white flex border-b border-white gap-5 w-full">
+        <!--Uno-->
+        <div class="w-1/4 items-center">
+          <div class="flex w-1/2 items-center gap-1">
+            <div><img width="400" height="400" src="https://i.postimg.cc/fbJSPMvq/image-removebg-preview-(6).png" alt=""></div>
+          </div>
+            <p class="text-xs pt-5">Instituto de educacion Superior Netpro. Formando profesionales desde hace mas de 50 años</p>
+        </div>
+        <!--DOS-->
+        <div class="flex flex-col w-1/4 text-left">
+          <h3 class="font-semibold pb-2">Programas de Estudio</h3>
+          <a class="text-xs p-1 hover:text-gray-300">Introduccion a ciberseguridad</a>
+          <a class="text-xs p-1 hover:text-gray-300">Redes</a>
+          <a class="text-xs p-1 hover:text-gray-300">Inteligencia artificial</a>
+          <a class="text-xs p-1 hover:text-gray-300">Programacion</a>
+          <a class="text-xs p-1 hover:text-gray-300">Tecnologia d ela informacion</a>
+          <a class="text-xs p-1 hover:text-gray-300">Instruccion digital</a>
+          <a class="text-xs p-1 hover:text-gray-300">Sostenibilidad</a>
+          <a class="text-xs p-1 hover:text-gray-300">Cisco packet tracer</a>
+        </div>
+        <!--Tres-->
+        <div class="flex flex-col w-1/4 text-left">
+          <h3 class="font-semibold pb-2">Recursos</h3>
+          <a href="https://site2.q10.com/User/Login" target="_blank" class="pl-1 pb-1 pt-1 text-xs hover:text-gray-300">Plataforma Virtual</a>
+          <a class="p-1 text-xs hover:text-gray-300">Noticias y Eventos</a>
+        </div>
+        <!--Cuatro-->
+        <div class="flex flex-col w-1/4 text-left">
+          <h3 class="font-semibold pb-2">Enlaces Rápidos</h3>
+          <a  class="pl-1 pb-1 pt-1 text-xs hover:text-gray-300">Contactos</a>
+          <a class="p-1 text-xs hover:text-gray-300">Mision y visión</a>
+        </div>
+      </div>
+
+      <!--Final-->
+      <div class="flex justify-between  pl-4 pr-0 pt-4 pb-6 ">
+        <p class="text-white text-xs">&copy; 2025 NETPRO -Programa de Estudios Arquitectura de Plataformas y Servicios de TI</p>
+        <div class="flex gap-2">
+          <a href="https://www.tiktok.com/@net_pro_lb?is_from_webapp=1&sender_device=pc" class="px-1 py-1 rounded-lg bg-gray-200 hover:bg-gray-300  hover:text-gray-50" target="_blank"><img width="15" eight="15" src="https://i.postimg.cc/Fs5nSD89/tiktok.jpg" alt="tiktok-new"/></a>
+          <a href="https://www.facebook.com/netpro.sarl" class="px-1 py-1 rounded-lg bg-gray-200 hover:bg-gray-300  hover:text-gray-50" target="_blank"><img width="15" height="15" src="https://img.icons8.com/fluency/48/facebook-new.png" alt="facebook-new"/></a>
+          <a href="https://www.instagram.com/netpro.lb?igsh=c2ZjMHY0ODRuZHdy" class="px-1 py-1 rounded-lg bg-gray-200 hover:bg-gray-300  hover:text-gray-50" target="_blank"><img width="15" height="15" src="https://i.postimg.cc/bJ4V3TvH/instagram.jpg" alt="instagram-logo"/></a>
+      </div>
+    </div>
+  </footer>
+</html>

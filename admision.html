@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admisión</title>
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+<div class="relative">
+  <div class="fixed w-full z-50">
+      <!-- BARRA DE NAVEGACION PARTE 1 -->
+      <div class="py-1 p-10 bg-netpro-green-oscuro text-sm text-gray-300 ">
+        <div class="flex container justify-between mx-auto ">
+          <div class="flex items-center">
+            <div>
+              Centro Educativo especializado en tecnología 
+            </div>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-4">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+            </svg>
+          </div>
+          <div class="flex items-center gap-x-4 ">
+            <a href="https://www.facebook.com/netpro.sarl" class="hover:text-gray-50" target="_blank">Facebook</a>
+            <a href="https://www.instagram.com/netpro.lb?igsh=c2ZjMHY0ODRuZHdy" class="hover:text-gray-50" target="_blank">Instagram</a>
+            <a href="https://www.tiktok.com/@net_pro_lb?is_from_webapp=1&sender_device=pc" class="hover:text-gray-50" target="_blank">TikTok</a>
+          </div>
+        </div>    
+      </div>
+
+      <!-- BARRA DE NAVEGACION PARTE 2 -->
+      <div class="px-1 relative bg-white shadow-md">
+        <div class="container mx-auto py-5 flex justify-between items-center">
+          <div class="flex items-center gap-x-6">
+            <img src="https://i.postimg.cc/N0Jhtmdb/logonetpro.jpg" alt="Netpro" class="w-64 h-auto">
+            
+              <!-- MENU NOSOTROS -->
+            <a href="index.html" class="text-gray-700  hover:text-sky-600">Inicio</a>
+
+            <div class="relative group">
+              <button class="flex items-center gap-1 text-gray-700 hover:text-sky-600 transition">
+                <span>Nosotros</span>
+                <svg class="w-4 h-4 text-gray-500  group-hover:rotate-180 transition-transform duration-200"
+                  fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+
+              <!-- ZONA ACTIVA INVISIBLE que evita la zona muerta -->
+              <div class="left-0 top-full w-full h-4 group-hover:block hidden absolute"></div>
+
+              <!-- SUBMENÚ -->
+              <div
+                class="left-0 top-full translate-y-4
+                      w-52 bg-white/95 backdrop-blur border border-gray-200 rounded-xl shadow-xl
+                      opacity-0 invisible group-hover:opacity-100 group-hover:visible
+                      pointer-events-none group-hover:pointer-events-auto
+                      transition-all duration-200 z-50 absolute">
+
+                <a href="historia.html" class="block px-4 py-2 mx-1 mt-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md">
+                  Historia
+                </a>
+
+                <a href="mentoria.html" class="block px-4 py-2 mx-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                  Mentoría institucional
+                </a>
+              </div>
+            </div>   
+            
+
+            <!-- MENU PROGRAMAS DE CISCO -->
+           <div class="relative group">
+             <button class="flex items-center gap-1 text-gray-700 hover:text-sky-600 transition">
+               <span>Áreas tematicas</span>
+               <svg class="w-4 h-4 text-gray-500 transition-transform duration-200 group-hover:rotate-180"
+                 fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+
+            <!-- ZONA ACTIVA INVISIBLE -->
+            <div class="absolute left-0 top-full w-full h-4 group-hover:block hidden"></div>
+
+            <!-- SUBMENÚ -->
+            <div
+              class="absolute left-0 top-full translate-y-4
+                    w-52 bg-white/95 backdrop-blur border border-gray-200 rounded-xl shadow-xl
+                    opacity-0 invisible group-hover:opacity-100 group-hover:visible
+                    pointer-events-none group-hover:pointer-events-auto
+                    transition-all duration-200 z-50">
+
+              <a href="ciberseguridad.html" class="block px-4 py-2 mx-1 mt-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                Ciberseguridad
+              </a>
+
+              <a href="redes.html" class="block px-4 py-2 mx-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                Redes
+              </a>
+
+              <a href="inteligencia.html" class="block px-4 py-2 mx-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                Inteligencia artificial y ciencia de datos
+              </a>
+
+              <a href="programacion.html" class="block px-4 py-2 mx-1 mb-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                Programación
+              </a>
+
+              <a href="tecnologia.html" class="block px-4 py-2 mx-1 mb-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                Tecnología de la informacion
+              </a>
+
+              <a href="instruccion.html" class="block px-4 py-2 mx-1 mb-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                Instruccion digital
+              </a>
+
+              <a href="sostenibilidad.html" class="block px-4 py-2 mx-1 mb-1 text-sm text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md  ">
+                sostenibilidad
+              </a>
+
+              <a href="cisco.html" class="block px-4 py-2 text-sm mx-1 mb-1 text-gray-700 hover:bg-sky-50 hover:text-sky-700 transition rounded-md ">
+                Cisco Packet tracer
+              </a>
+
+            </div>
+           </div>  
+
+            <!--ADMISION -->
+            <a href="admision.html" class="text-gray-700  hover:text-sky-600">Admisión</a>
+
+            <!--Certificaciones-->
+            <a href="certificaciones.html" class="mr-2 text-gray-700  hover:text-sky-600">Certificaciones</a>     
+          </div>
+
+          <div class="flex gap-x-6">
+              <a href="https://site2.q10.com/User/Login" class=" flex items-center px-5 py-3 border-2 rounded-lg  bg-netpro-azul-claro text-white font-bold hover:bg-white hover:text-netpro-azul-claro  border-netpro-azul-claro " target="_blank">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 9V5.25A2.25 2.25 0 0 1 10.5 3h6a2.25 2.25 0 0 1 2.25 2.25v13.5A2.25 2.25 0 0 1 16.5 21h-6a2.25 2.25 0 0 1-2.25-2.25V15M12 9l3 3m0 0-3 3m3-3H2.25" />
+                    </svg>
+                  Plataforma digital</a> 
+          </div>
+        </div>
+      </div>
+  </div>
+  
+  <!--titulo-->
+  <div class="relative w-full h-full ">
+        <img src="https://i.postimg.cc/pTkTvxC2/admision.jpg" alt="Fondo" class="absolute w-full h-full object-cover z-0">
+        <div class="absolute inset-0 bg-netpro-azul-claro/70 z-10 "></div>
+
+        <div class="flex flex-row items-center relative justify-start z-20 p-45 pt-80 h-full">
+            <h1 class="text-white text-6xl font-bold">Admisión </h1>
+        </div>
+  </div>
+  
+  <!--informacion-->
+  <div class="flex flex-row justify-start px-45 py-20 gap-x-10">
+    <div class="w-1/2 flex flex-col">
+        <h2 class="text-3xl font-semibold ">¿Cómo ingresar a la NETPRO INSTITUTE?</h2>
+        <h3 class="text-2xl font-semibold pt-5">1. Infórmate</h3>
+        <p>Revisa la siguiente dirección que contiene el reglamento para ingresar a NETPRO INSTITUTE</p>
+        <h3 class="text-2xl font-semibold pt-5">2. Selecciona una modalidad</h3>
+        <p>Selecciona una modalidad en la parte inferior de esta página (Modalidades de Ingreso) <br>Busca la modalidad que más se acomode a tu condición.</p>
+        <h3 class="text-2xl font-semibold pt-5">3. Estudiar</h3>
+        <p>Encuentra el temario en la siguiente dirección:</p>
+        <a class="px-10 font-semibold hover:text-netpro-green-oscuro" href="https://ucsm.edu.pe/wp-content/uploads/2020/11/TEMARIO-ADMISI%C3%93N-2021-MODI.pdf?_gl=1*qs9k88*_ga*MjI1NjA4NzYzLjE3NTI0MzQwMTU.*_ga_J8Y72BQ6PL*czE3NjU1NDIwNjIkbzUkZzEkdDE3NjU1NDIwNjckajU1JGwwJGgw*_ga_LV0SHDLPL7*czE3NjU1NDIwNjIkbzEyJGcxJHQxNzY1NTQyMDY5JGo1MyRsMCRoMA..&_ga=2.257331144.2108844190.1765502519-225608763.1752434015"><u>TEMARIO</u></a> <!--ESTE ES UN TEMARIO DE EJEMPLO-->
+    </div>
+
+    <div class="w-1/2 flex flex-col items-center">
+        <svg class="w-70 h-70 text-netpro-green-oscuro" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="size-3">
+        <path d="M21.731 2.269a2.625 2.625 0 0 0-3.712 0l-1.157 1.157 3.712 3.712 1.157-1.157a2.625 2.625 0 0 0 0-3.712ZM19.513 8.199l-3.712-3.712-12.15 12.15a5.25 5.25 0 0 0-1.32 2.214l-.8 2.685a.75.75 0 0 0 .933.933l2.685-.8a5.25 5.25 0 0 0 2.214-1.32L19.513 8.2Z" />
+        </svg>
+    </div>
+  </div>
+
+   <!--modalidades-->
+  <div class="flex flex-col px-45 pt-20 pb-10  bg-netpro-green-oscuro">
+    <h2 class="text-center text-3xl text-white font-bold">Si ya terminaste el colegio, inscríbete en una de las modalidades <br> de admisión que tenemos para ti.</h2>
+    <p class="text-2xl text-white pt-10"> Conoce nuestras modalidades de admisión:</p>
+  </div>
+  
+  <!--tipos de modalidades-->
+  <!--modalidad tercio superior-->
+  <div class="flex items-center w-full h-full bg-gray-200">
+        <div class="w-1/2 ">
+            <img src="https://i.postimg.cc/ZqH4gmJS/admision-3.jpg" alt="Fondo" class="object-cover w-full">
+        </div>
+
+        <div class="w-1/2 flex flex-col items-star pr-45 pl-20">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="icon">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.636 50.636 0 0 0-2.658-.813A59.906 59.906 0 0 1 12 3.493a59.903 59.903 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342M6.75 15a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm0 0v-3.675A55.378 55.378 0 0 1 12 8.443m-7.007 11.55A5.981 5.981 0 0 0 6.75 15.75v-1.5" />
+            </svg>
+
+            <h2 class="text-3xl font-bold">Tercio superior</h2>
+            <p class="pb-10 text-2xl font-semibold">Si perteneciste al tercio superior en 4° y 5° <br>de secundaria.</p>
+
+            <div>
+                <div class="border-b pb-2"><h3 class="text-2xl font-semibold pt-5">Benefios</h3></div>
+                <ul class="list-disc pl-5 py-5">
+                    <li>Ingresa directo</li>
+                    <li>Exonérate de las nivelaciones</li>
+                </ul>
+            </div>
+
+            <div>
+                <div class="border-b pb-2"><h3 class="text-2xl font-semibold pt-5">Requisitos</h3></div>
+                <ul class="list-disc pl-5 py-5">
+                    <li>Ficha de inscripción</li>
+                    <li>Fotocopia DNI</li>
+                    <li>Constancia de pago de los derechos de admisión</li>
+                    <li>Certificado de Estudios de la Institución Originales</li>
+                    <li>Fotocopia legalizada del Despacho Oficial de la institución de procedencia</li>
+                    <li>Certificado de estar en actividad o constancia de no haber pasado a retiro como medida disciplinaria</li>
+                </ul>
+            </div>
+        </div>
+  </div>
+
+  <!--modalidad Buen rendimiento escolar-->
+  <div class="flex items-center w-full h-full bg-gray-200">
+
+        <div class="w-1/2 flex flex-col items-star pr-20 pl-45">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="icon">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.636 50.636 0 0 0-2.658-.813A59.906 59.906 0 0 1 12 3.493a59.903 59.903 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342M6.75 15a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm0 0v-3.675A55.378 55.378 0 0 1 12 8.443m-7.007 11.55A5.981 5.981 0 0 0 6.75 15.75v-1.5" />
+            </svg>
+
+            <h2 class="text-3xl font-bold">Buen rendimiento escolar</h2>
+            <p class="pb-10 text-2xl font-semibold">Si tienes en promedio 70% de A o AD y 30% de B (en 4° y 5° de secundaria).</p>
+
+            <div>
+                <div class="border-b pb-2"><h3 class="text-2xl font-semibold pt-5">Benefios</h3></div>
+                <ul class="list-disc pl-5 py-5">
+                    <li>Ingresa directo</li>
+                    <li>Rendirás una prueba de definición de niveles para evaluar si necesitas nivelación <br>(Matemática o Redacción)</li>
+                </ul>
+            </div>
+
+            <div>
+                <div class="border-b pb-2"><h3 class="text-2xl font-semibold pt-5">Requisitos</h3></div>
+                <ul class="list-disc pl-5 py-5">
+                    <li>Ficha de inscripción</li>
+                    <li>Fotocopia DNI</li>
+                    <li>Constancia de pago de los derechos de admisión</li>
+                    <li>Certificado de Estudios de la Institución Originales</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="w-1/2 ">
+            <img src="https://i.postimg.cc/fR69Lxdz/admision-2.jpg" alt="Fondo" class="object-cover w-full">
+        </div>
+  </div>
+
+  <!--modalidad admisión preferencial-->
+  <div class="flex items-center w-full h-full bg-gray-200">
+        <div class="w-1/2 ">
+            <img src="https://i.postimg.cc/ZqH4gmJS/admision-3.jpg" alt="Fondo" class="object-cover w-full">
+        </div>
+
+        <div class="w-1/2 flex flex-col items-star pr-45 pl-20">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="icon">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.636 50.636 0 0 0-2.658-.813A59.906 59.906 0 0 1 12 3.493a59.903 59.903 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342M6.75 15a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm0 0v-3.675A55.378 55.378 0 0 1 12 8.443m-7.007 11.55A5.981 5.981 0 0 0 6.75 15.75v-1.5" />
+            </svg>
+
+            <h2 class="text-3xl font-bold">Examen de admisión preferencial</h2>
+            <p class="pb-10 text-2xl font-semibold">Si terminas el colegio este año, puedes postular por este examen.</p>
+
+            <div>
+                <div class="border-b pb-2"><h3 class="text-2xl font-semibold pt-5">Benefios</h3></div>
+                <ul class="list-disc pl-5 py-5">
+                    <li>Accede a un precio especial en la inscripción al examen</li>
+                    <li>Puedes exonerarte de las nivelaciones de acuerdo con los resultados que obtengas en tu evaluación</li>
+                </ul>
+            </div>
+
+            <div>
+                <div class="border-b pb-2"><h3 class="text-2xl font-semibold pt-5">Requisitos</h3></div>
+                <ul class="list-disc pl-5 py-5">
+                    <li>Ficha de inscripción</li>
+                    <li>Fotocopia DNI</li>
+                    <li>Constancia de pago de los derechos de admisión</li>
+                    <li>Certificado de estudios de 1° a 5°</li>
+                    <li>Fotocopia legalizada del Despacho Oficial de la institución de procedencia</li>
+                </ul>
+            </div>
+        </div>
+  </div>
+
+
+</body>
+<!--Pie de pagina-->
+  <footer class="flex items-center  bg-netpro-green-oscuro">
+    <div class="py-2 px-45  w-full ">
+      <div class=" mx-4 py-8 text-white flex border-b border-white gap-5 w-full">
+        <!--Uno-->
+        <div class="w-1/4 items-center">
+          <div class="flex w-1/2 items-center gap-1">
+            <div><img width="400" height="400" src="https://i.postimg.cc/fbJSPMvq/image-removebg-preview-(6).png" alt=""></div>
+          </div>
+            <p class="text-xs pt-5">Instituto de educacion Superior Netpro. Formando profesionales desde hace mas de 50 años</p>
+        </div>
+        <!--DOS-->
+        <div class="flex flex-col w-1/4 text-left">
+          <h3 class="font-semibold pb-2">Programas de Estudio</h3>
+          <a class="text-xs p-1 hover:text-gray-300">Introduccion a ciberseguridad</a>
+          <a class="text-xs p-1 hover:text-gray-300">Redes</a>
+          <a class="text-xs p-1 hover:text-gray-300">Inteligencia artificial</a>
+          <a class="text-xs p-1 hover:text-gray-300">Programacion</a>
+          <a class="text-xs p-1 hover:text-gray-300">Tecnologia d ela informacion</a>
+          <a class="text-xs p-1 hover:text-gray-300">Instruccion digital</a>
+          <a class="text-xs p-1 hover:text-gray-300">Sostenibilidad</a>
+          <a class="text-xs p-1 hover:text-gray-300">Cisco packet tracer</a>
+        </div>
+        <!--Tres-->
+        <div class="flex flex-col w-1/4 text-left">
+          <h3 class="font-semibold pb-2">Recursos</h3>
+          <a href="https://site2.q10.com/User/Login" target="_blank" class="pl-1 pb-1 pt-1 text-xs hover:text-gray-300">Plataforma Virtual</a>
+          <a class="p-1 text-xs hover:text-gray-300">Noticias y Eventos</a>
+        </div>
+        <!--Cuatro-->
+        <div class="flex flex-col w-1/4 text-left">
+          <h3 class="font-semibold pb-2">Enlaces Rápidos</h3>
+          <a  class="pl-1 pb-1 pt-1 text-xs hover:text-gray-300">Contactos</a>
+          <a class="p-1 text-xs hover:text-gray-300">Mision y visión</a>
+        </div>
+      </div>
+
+      <!--Final-->
+      <div class="flex justify-between  pl-4 pr-0 pt-4 pb-6 ">
+        <p class="text-white text-xs">&copy; 2025 NETPRO -Programa de Estudios Arquitectura de Plataformas y Servicios de TI</p>
+        <div class="flex gap-2">
+          <a href="https://www.tiktok.com/@net_pro_lb?is_from_webapp=1&sender_device=pc" class="px-1 py-1 rounded-lg bg-gray-200 hover:bg-gray-300  hover:text-gray-50" target="_blank"><img width="15" eight="15" src="https://i.postimg.cc/Fs5nSD89/tiktok.jpg" alt="tiktok-new"/></a>
+          <a href="https://www.facebook.com/netpro.sarl" class="px-1 py-1 rounded-lg bg-gray-200 hover:bg-gray-300  hover:text-gray-50" target="_blank"><img width="15" height="15" src="https://img.icons8.com/fluency/48/facebook-new.png" alt="facebook-new"/></a>
+          <a href="https://www.instagram.com/netpro.lb?igsh=c2ZjMHY0ODRuZHdy" class="px-1 py-1 rounded-lg bg-gray-200 hover:bg-gray-300  hover:text-gray-50" target="_blank"><img width="15" height="15" src="https://i.postimg.cc/bJ4V3TvH/instagram.jpg" alt="instagram-logo"/></a>
+      </div>
+    </div>
+  </footer>
+
+</div>
+</html>
